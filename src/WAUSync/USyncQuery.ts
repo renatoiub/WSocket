@@ -101,8 +101,8 @@ export class USyncQuery {
 		return this
 	}
 
-	withContactProtocol() {
-		this.protocols.push(new USyncContactProtocol())
+	withContactProtocol(addressingMode?: 'pn' | 'lid') {
+		this.protocols.push(new USyncContactProtocol(addressingMode))
 		return this
 	}
 
